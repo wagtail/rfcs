@@ -3,7 +3,7 @@
 - RFC: 118
 - Author: Thibaud Colas
 - Created: 2026-11-04
-- Last Modified: 2026-11-11
+- Last Modified: 2026-11-23
 
 ## Abstract
 
@@ -31,13 +31,13 @@ Here is the status of roadmap items for the latest release, v8.1 (November 2026)
 
 Proposed roadmap items for v8.2 (February 2027).
 
-| Item                                                          | Size | Strategic theme                    |
-| ------------------------------------------------------------- | ---- | ---------------------------------- |
-| [JPEG XL images support](#jpeg-xl-images-support)             | S    | 🏔️ Future-ready content management |
-| [API v3 stable](#api-v3-stable)                               | L    | 🏗️ Enabling capabilities           |
-| [Permission model refinements](#permission-model-refinements) | L    | 🏗️ Enabling capabilities           |
-| [Documentation overhaul](#documentation-overhaul)             | L    | 🏗️ Enabling capabilities           |
-| [MCP UX experimentation](#mcp-ux-experimentation)             | L    | 🏔️ Future-ready content management |
+| Item                                                          | Status       | Size | Strategic theme                    |
+| ------------------------------------------------------------- | ------------ | ---- | ---------------------------------- |
+| [JPEG XL images support](#jpeg-xl-images-support)             | From: Future | M    | 🏔️ Future-ready content management |
+| [API v3 stable](#api-v3-stable)                               | New          | L    | 🏗️ Enabling capabilities           |
+| [Permission model refinements](#permission-model-refinements) | New          | L    | 🏗️ Enabling capabilities           |
+| [Documentation overhaul](#documentation-overhaul)             | From: Future | L    | 🏗️ Enabling capabilities           |
+| [MCP UX experimentation](#mcp-ux-experimentation)             | New          | M    | 🏔️ Future-ready content management |
 
 ### [JPEG XL images support](https://github.com/wagtail/roadmap/issues/235)
 
@@ -51,11 +51,13 @@ Size: L, Strategic theme: 🏗️ Enabling capabilities
 
 Continuation of [Write API follow-ups](https://github.com/wagtail/roadmap/issues/239). Stabilization of the [v3 API](https://docs.wagtail.org/en/latest/advanced_topics/api/v3/index.html) to drop its 'preview' label, with the goal of it being a safe default for new headless projects and production-ready for "write" integration use cases. Tentatively including:
 
-- Adoption of the v3 API for [bakerydemo-headless](https://github.com/wagtail/bakerydemo-headless)
-- Dogfooding of API v3 for the Wagtail user guide, and wagtail.org
+- Adoption of the v3 API for [bakerydemo-headless](https://github.com/wagtail/bakerydemo-headless).
+- Dogfooding of API v3 for the Wagtail user guide, and wagtail.org.
 - More API v3 content in developer docs, user docs, tutorials, marketing.
+- Better support for customizations and extensibility of the API.
 - API v2 feature parity, formal deprecation, and official "v2 API" replacement package.
-- More advanced authentication features (tokens expiry, pluggable auth, etc)
+- Functionality improvements and bug fixes to ensure the API and CLI are robust and reliable for production use.
+- More advanced authentication and authorization features (tokens expiry, pluggable auth, etc).
 
 ### Permission model refinements
 
@@ -91,12 +93,12 @@ Also includes work on the [User guide MCP](https://guide.wagtail.org/en/about/do
 
 Proposed roadmap items for v8.3 LTS (May 2027).
 
-| Item                                                                        | Size | Strategic theme                    |
-| --------------------------------------------------------------------------- | ---- | ---------------------------------- |
-| [Integrated measurement and tracking](#integrated-measurement-and-tracking) | L    | 🏔️ Future-ready content management |
-| [Shareable previews](#shareable-previews)                                   | S    | 🏔️ Future-ready content management |
-| [Generic content importer](#generic-content-importer)                       | M    | 🏔️ Future-ready content management |
-| [API v3 final](#api-v3-final)                                               | L    | 🏔️ Future-ready content management |
+| Item                                                                        | Status       | Size | Strategic theme                    |
+| --------------------------------------------------------------------------- | ------------ | ---- | ---------------------------------- |
+| [Integrated measurement and tracking](#integrated-measurement-and-tracking) | From: 8.2    | L    | 🏔️ Future-ready content management |
+| [Shareable previews](#shareable-previews)                                   | From: Future | S    | 🏔️ Future-ready content management |
+| [Generic content importer](#generic-content-importer)                       | From: Future | M    | 🏔️ Future-ready content management |
+| [API v3 final](#api-v3-final)                                               | New          | L    | 🏔️ Future-ready content management |
 
 ### [Integrated measurement and tracking](https://github.com/wagtail/roadmap/issues/247)
 
@@ -120,7 +122,7 @@ _Moving from "Future" backlog to Wagtail 8.3 LTS, pending feature sponsorship._
 
 Size: L, Strategic theme: 🏗️ Enabling capabilities
 
-Finalization of the API v3 and deprecation of the v2 API.
+Finalization of the API v3 and deprecation of the v2 API. Follow-ups dependent on community feedback.
 
 ## Roadmap for "Future" releases
 
