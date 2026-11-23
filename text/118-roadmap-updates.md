@@ -49,7 +49,7 @@ Support for [JPEG XL](https://en.wikipedia.org/wiki/JPEG_XL) (.jxl) image upload
 
 Size: L, Strategic theme: 🏗️ Enabling capabilities
 
-Continuation of [Write API follow-ups](https://github.com/wagtail/roadmap/issues/239). Stabilization of the [v3 API](https://docs.wagtail.org/en/latest/advanced_topics/api/v3/index.html) to drop its 'preview' label, with the goal of it being a safe default for new headless projects and production-ready for "write" integration use cases. Tentatively including:
+Continuation of [Write API follow-ups](https://github.com/wagtail/roadmap/issues/239), including v2 API deprecation. Stabilization of the [v3 API](https://docs.wagtail.org/en/latest/advanced_topics/api/v3/index.html) to drop its 'preview' label, with the goal of it being a safe default for new headless projects and production-ready for "write" integration use cases. Tentatively including:
 
 - Adoption of the v3 API for [bakerydemo-headless](https://github.com/wagtail/bakerydemo-headless).
 - Dogfooding of API v3 for the Wagtail user guide, and wagtail.org.
