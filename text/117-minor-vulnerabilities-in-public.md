@@ -48,7 +48,7 @@ The Wagtail security team will retain the authority to adjust severity levels ba
 
 High severity vulnerabilities should be reported via email to `security@wagtail.org`, as they are now. Moderate or low severity vulnerabilities should be opened as public GitHub issues, unless there is a strong reason for them to be handled privately. A new issue template will be created for this purpose, which will be tuned to the needs of security reports, and will tag the issue with the "component:Security" label. Where a reporter is unsure whether a vulnerability qualifies as high severity, they should email `security@wagtail.org`.
 
-The security team will assess the severity of all reports received by email. If an issue is determined to be moderate or low severity, they will ask the reporter to open a public issue on GitHub, or open an issue themselves if the reporter does not do so within a few weeks.
+The security team will assess the severity of all reports received by email. If an issue is determined to be moderate or low severity, they will open an issue themselves based on the information provided by the reporter.
 
 ### Changes to patching and release process
 
