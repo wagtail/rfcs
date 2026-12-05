@@ -65,9 +65,11 @@ Handling medium and low severity vulnerabilities through public GitHub issues wi
 ### Actions to take on adopting this policy
 
 * Update `docs/contributing/security.md`
-* Create issue template for security issues in `.github/ISSUE_TEMPLATE/`
+* Create issue labels for "severity:moderate" and "severity:low"
+* Create issue template for security issues in `.github/ISSUE_TEMPLATE/`, consisting of:
+  * Vulnerability description
+  * Steps to reproduce
+  * Suggested fix
+  * Versions affected (if known)
+  * AI disclosure
 * Announce via wagtail.org blog and GitHub discussions
-
-### Open questions
-
-* What fields should the issue template for security reports contain? "Steps to reproduce" is definitely one, although that's in the standard issue template anyhow. It's probably better _not_ to prompt reporters for details such as severity, as we will make our own assessment on that, and researchers have a tendency to overstate this and write more than we would like in the name of justifying it. I recall that curl has some good guidelines on writing helpful security reports that would provide a good steer here.
